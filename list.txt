@@ -1,0 +1,22 @@
+1. Write a Prolog program to print a list of items.
+2. Write a Prolog program to find maximum between two numbers.
+3. Write a Prolog program to find the GPA of a student.
+4. Write a Prolog program that describes the student-professor relationships.
+5. Write a Prolog program to find nth number of Fibonacci series.
+6. Write a Prolog program to calculate factorial of a number.
+7. Write a Prolog program to demonstrate the cube of a number.
+8. Write a Prolog program to satisfy a list of goals.
+9. Write a Prolog program to find GCD and LCM of two numbers.
+10. Write a Prolog program for a cyclic graph.
+11. Write a Prolog program for file handling.
+12. Write a Prolog program to implement bubble sort.
+13. Write a Prolog program to concatenate two lists.
+14. Write a Prolog program to delete an element from a list.
+15. Write a Prolog program to insert an element into a list.
+16. Write a LISP program applying basic LIST manipulation function and verify their operation.
+17. Write a LISP program applying additional LIST manipulation function and verify their operation.
+18. Write a LISP program to calculate the maximum and minimum of some numbers.
+19. Write a LISP program using PutProp function to get different properties of an object.
+20. Write a C++ program to implement Breadth First Search algorithm.
+21. Write a C++ program to implement Depth First Search algorithm.
+22. Write a C++ program to implement A* Search Algorithm.
